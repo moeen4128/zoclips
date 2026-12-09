@@ -109,6 +109,12 @@ GoRouter _buildRouter() {
             const Scaffold(body: Text('B-Roll Template Page')),
       ),
       GoRoute(
+        path: '/social-accounts',
+        name: 'social-accounts',
+        builder: (context, state) =>
+            const Scaffold(body: Text('Social Accounts Page')),
+      ),
+      GoRoute(
         path: '/settings',
         name: 'settings',
         builder: (context, state) =>
@@ -174,6 +180,24 @@ void main() {
 
     expect(find.text('B-Roll Template Page'), findsOneWidget);
   });
+
+  testWidgets(
+    'tapping Social accounts navigates to the social-accounts route',
+    (tester) async {
+      await tester.pumpWidget(
+        MaterialApp.router(
+          theme: AppTheme.darkTheme,
+          routerConfig: _buildRouter(),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Social accounts'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Social Accounts Page'), findsOneWidget);
+    },
+  );
 
   testWidgets('tapping Settings navigates to the settings route', (
     tester,

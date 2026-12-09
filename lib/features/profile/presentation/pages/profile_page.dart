@@ -70,6 +70,12 @@ class _ProfileViewState extends State<_ProfileView> {
                 onTap: () => context.pushNamed(RouteNames.brollTemplate),
               ),
               ProfileMenuRow(
+                leadingIcon: Icons.link_rounded,
+                label: 'Social accounts',
+                showDivider: true,
+                onTap: () => context.pushNamed(RouteNames.socialAccounts),
+              ),
+              ProfileMenuRow(
                 leadingIcon: Icons.bar_chart_rounded,
                 label: 'Analytics',
                 showDivider: false,

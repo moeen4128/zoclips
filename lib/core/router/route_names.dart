@@ -14,6 +14,7 @@ class RouteNames {
   static const String clipDetail = 'clip-detail';
   static const String createClips = 'create-clips';
   static const String brollTemplate = 'broll-template';
+  static const String socialAccounts = 'social-accounts';
 }
 
 class RoutePaths {
@@ -32,4 +33,5 @@ class RoutePaths {
   static const String clipDetail = '/videos/:videoId/clips/:clipId';
   static const String createClips = '/create-clips';
   static const String brollTemplate = '/broll-template';
+  static const String socialAccounts = '/social-accounts';
 }

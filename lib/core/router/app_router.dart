@@ -16,6 +16,7 @@ import '../../features/create_clips/presentation/pages/create_clips_args.dart';
 import '../../features/create_clips/presentation/pages/create_clips_page.dart';
 import '../../features/broll/presentation/pages/broll_template_page.dart';
 import '../../features/home/data/models/video_model.dart';
+import '../../features/social_accounts/presentation/pages/social_accounts_page.dart';
 
 class AppRouter {
   AppRouter._();
@@ -116,6 +117,11 @@ class AppRouter {
         path: RoutePaths.brollTemplate,
         name: RouteNames.brollTemplate,
         builder: (context, state) => const BrollTemplatePage(),
+      ),
+      GoRoute(
+        path: RoutePaths.socialAccounts,
+        name: RouteNames.socialAccounts,
+        builder: (context, state) => const SocialAccountsPage(),
       ),
     ],
   );
